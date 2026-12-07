@@ -18,18 +18,26 @@ The Excel workbook (`NGN_Multi_Asset_Portfolio_Tracker.xlsx`) is organized into 
 * **Asset Master Table:** Stores ticker symbols, full asset names, asset classes, and annual dividend/coupon yields for 8 Nigerian securities (`MTNN`, `DANGCEM`, `GTCO`, `ZENITHBANK`, `STANBIC`, `UHOMREIT`, `NTB-364D`, and `FGN-2034`).
 * **Historical Price & Index Series:** Tracks monthly closing prices (in `₦`) for equities/REITs and index values for fixed-income instruments alongside the `NGX ASI` benchmark from October 2025 to November 2026.
 
+<img width="1806" height="298" alt="market-data" src="https://github.com/user-attachments/assets/838d4bab-f817-43ab-a777-4ff1818b0068" />
+
 ### 2. `Holdings Tracker`
 * **Position & Valuation Engine:** Dynamically pulls current prices and dividend yields via `XLOOKUP` to compute market value, cost basis (`₦10,000,000` initial capital), portfolio weights, unrealized gains/losses, simple returns, and estimated annual income.
 * **Asset Class Roll-Up:** Uses `SUMIFS` to aggregate total market valuation and allocation percentages across asset classes (`Equity`, `T-Bill`, `Bond`, `REIT`).
+
+<img width="1837" height="327" alt="Screenshot 2026-12-07 170329" src="https://github.com/user-attachments/assets/fe4dd911-5852-4764-9d9c-98fbe8b82d43" />
 
 ### 3. `Risk and Returns`
 * **Monthly Return Matrix:** Computes periodic returns across all 8 holdings, weighted monthly portfolio returns, and benchmark returns.
 * **Wealth & Drawdown Tracking:** Models a Cumulative Wealth Index (Base = 100), running peaks, and periodic drawdowns to pinpoint maximum peak-to-trough decline.
 * **Performance & Risk Summary:** Calculates arithmetic mean monthly return, Compound Annual Growth Rate (CAGR), monthly/annualized volatility, active return, annualized tracking error, and the annualized Sharpe ratio (using a `19.50%` risk-free rate).
 
+<img width="1870" height="317" alt="Screenshot 2026-12-07 170521" src="https://github.com/user-attachments/assets/d6a3b91e-a98c-44ae-a4eb-8623be09a7a1" />
+
 ### 4. `Dashboard`
 * **Executive KPI Cards:** Highlights headline figures including Total Portfolio Value, Total Unrealized Gain, Annualized Return (CAGR), Annualized Volatility, Maximum Drawdown, and Estimated Annual Income.
 * **Interactive PivotTable & Charts:** Summarizes market value and unrealized gains/losses grouped by asset class and individual ticker, paired with visual charts for portfolio reporting.
+
+<img width="1787" height="526" alt="Screenshot 2026-12-07 170612" src="https://github.com/user-attachments/assets/5d92aa17-1876-42b9-a754-5d26b035456b" />
 
 ---
 
